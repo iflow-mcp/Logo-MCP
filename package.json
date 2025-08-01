@@ -46,6 +46,7 @@
   "devDependencies": {
     "@types/jest": "^29.0.0",
     "@types/node": "^20.0.0",
+    "@types/potrace": "^2.1.5",
     "@types/url-parse": "^1.4.11",
     "jest": "^29.0.0",
     "ts-jest": "^29.0.0",

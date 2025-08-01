@@ -1,0 +1,49 @@
+# 源代码
+src/
+*.ts
+!*.d.ts
+
+# 测试文件
+**/*.test.*
+**/__tests__/
+coverage/
+
+# 开发配置
+tsconfig.json
+jest.config.js
+.eslintrc.*
+.prettierrc.*
+
+# 文档和示例
+docs/
+examples/
+*.md
+!README.md
+
+# Git相关
+.git/
+.gitignore
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+logs/
+
+# 临时文件
+temp/
+tmp/
+
+# 环境变量
+.env*
+
+# 依赖
+node_modules/
+
+# 构建缓存
+.cache/
+.parcel-cache/
