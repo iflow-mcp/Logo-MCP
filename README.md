@@ -29,7 +29,7 @@
 
 1. 安装依赖：
 ```bash
-npm install logo-mcp
+npm install @lucianaib/logo-mcp
 ```
 
 2. 在MCP客户端配置中添加：
@@ -38,7 +38,7 @@ npm install logo-mcp
   "mcpServers": {
     "logo-mcp": {
       "command": "npx",
-      "args": ["logo-mcp"]
+      "args": ["@lucianaib/logo-mcp"]
     }
   }
 }
