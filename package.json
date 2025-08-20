@@ -1,5 +1,5 @@
 {
-  "name": "@lucianaib/logo-mcp",
+  "name": "@iflow-mcp/logo-mcp",
   "version": "1.0.0",
   "description": "一个智能Logo提取和处理的MCP服务器，支持从网站URL自动识别并提取Logo图标",
   "main": "dist/index.js",
